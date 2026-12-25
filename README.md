@@ -14,6 +14,21 @@ Currently exploring how **LLMs + pgvector + clean data models** can transform tr
 
 ## 🏕 Featured Work
 
+### 🪎 LootVault.ai (Private Repo)
+
+Production website built using:
+
+- **Next.js App Router** + static rendering and on-demand ISR
+- **Supabase** (Postgres + Auth)
+- Allows users to catalog their collectibles and obtain valuation
+- **Daily ETL** for sourcing current market prices and other data
+- MVP focus is Magic: The Gathering
+- Upcoming AI features: (Card Scanner, Ways to Sell, Deck Builder)
+
+Visit LootVault here → **https://lootvault.ai**
+
+🎴 *Start cataloging your Magic: the Gathering collection for free today!!!*
+
 ### ⛺ Campvue.com (Private Repo)
 
 Production website built using:

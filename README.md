@@ -2,13 +2,13 @@
 
 Full-stack engineer building production-ready web apps with **Next.js** & **Supabase** — with a recent focus on **real-world AI search** and performance.
 
-I’m the developer behind **Campvue.com** — helping campers find the perfect site by combining:
+I'm an independent software developer building **Campvue.com** and **LootVault.ai** — two data-driven platforms focused on making complex information more accessible and useful.
 
-- 📍 High-quality campsite visuals + reviews
-- 🛟 Privacy, amenities, and terrain insights
-- 🧠 Semantic + vector-powered search (in development)
+- 🪎 LootVault — A collectibles platform for cataloging inventory, exploring card databases, and tracking estimated market value.
+- ⛺ Campvue — Campground discovery, detailed campsite insights, and AI-assisted search with Scout.
+- 🧠 Applied AI — Building practical LLM-powered tools using RAG, embeddings, pgvector, and structured data.
 
-Currently exploring how **LLMs + pgvector + clean data models** can transform trip planning.
+I enjoy turning complex data and modern technologies into polished, practical web applications.
 
 ---
 

@@ -29,6 +29,8 @@ Visit LootVault here → **https://lootvault.ai**
 
 🎴 *Start cataloging your Magic: the Gathering collection for free today!!!*
 
+---
+
 ### ⛺ Campvue.com (Private Repo)
 
 Production website built using:

@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Glenn Goodman
 
-Full-stack engineer building production-ready web apps with **Next.js** & **Supabase** — with a recent focus on **real-world AI search** and performance.
+Full-stack engineer building production-ready web apps with **Next.js** & **Supabase** — with a focus on **real-world AI search** and performance.
 
 I'm an independent software developer building **Campvue.com** and **LootVault.ai** — two data-driven platforms focused on making complex information more accessible and useful.
 
